@@ -1,0 +1,16 @@
+{
+  "name": "caremerge-title-fetcher",
+  "version": "1.0.0",
+  "description": "Caremerge test: fetch page titles via GET /I/want/title (callbacks, async, promises, streams)",
+  "main": "server-callbacks.js",
+  "scripts": {
+    "start:callbacks": "node server-callbacks.js",
+    "start:async": "node server-async.js",
+    "start:promises": "node server-promises.js",
+    "start:streams": "node server-streams.js"
+  },
+  "dependencies": {
+    "async": "^3.2.6",
+    "rxjs": "^7.8.1"
+  }
+}
